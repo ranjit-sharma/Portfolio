@@ -1,4 +1,4 @@
-# My Portfolio
+# My Portfolio.
 
 Welcome to my personal developer portfolio! This website serves as an interactive showcase of my engineering journey, featured works, technical capabilities, and design philosophy.
 
